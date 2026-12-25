@@ -1,4 +1,4 @@
-Clover's Difficulty Chart is a rarity-based spinning wheel game featuring 6 charts and 38 difficulties. Each difficulty has its own color, rarity, and description, with the later charts introducing increasingly unusual and extreme results.
+Clover's Difficulty Chart is a rarity-based difficulty chart wheel featuring 6 charts and 38 difficulties. Each difficulty has its own color, rarity, and description, with the later charts introducing increasingly unusual and extreme results.
 
 Choose a chart version to determine how many difficulties are included, then spin the wheel to receive a random result. You can play in normal mode, where the wheel spins and physically lands on a difficulty, or fast-paced mode, where multiple results appear as cards at once. Rare results are highlighted with notifications.
 
