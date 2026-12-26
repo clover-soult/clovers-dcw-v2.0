@@ -7,3 +7,6 @@ The game also includes a rarity points leaderboard. Normal spins award RP based 
 Beating the game is extraordinarily difficult. The first charts are relatively accessible, but the odds become drastically smaller as you progress. The final difficulty of Chart 6, Absolutism, has a listed rarity of 1 in 64 quintillion. Reaching it through random rolls would require an absurd amount of luck. Even getting close to the fourth chart is an exceptional and insane result.
 
 The game is designed to make every new difficulty feel like a major milestone, with the final charts representing increasingly improbable outcomes.
+
+THIS VERSION IS OUTDATED
+IMPORTANT: THIS IS OUTDATED, CHECK MY PROFILE FOR LATEST VERSIONS
